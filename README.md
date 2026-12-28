@@ -4,6 +4,8 @@
      width="100%"
      alt="Jana Shokr — Research Portfolio" />
 
+Artificial Intelligence · Software Engineering · Intelligent Systems
+
 [GitHub](https://github.com/jana-shokr) ·
 [LinkedIn](https://www.linkedin.com/in/jana-shokr/)
 
@@ -13,67 +15,60 @@
 
 ## Overview
 
-My research explores the intersection of artificial intelligence,
-software engineering, and human perception, with particular
-interests in model interpretability, information extraction,
-and audio signal processing.
-
-This repository documents selected research experiences,
-technical methodologies, and individual contributions.
+My research explores the intersection of artificial
+intelligence, software engineering, and human perception,
+with interests in model interpretability, information
+extraction, and audio signal processing.
 
 ## Research Projects
 
-### Multimodal Model Interpretability
+<a href="./multimodal-interpretability/README.md">
+    <img src="./assets/multimodal-banner.svg"
+         width="100%"
+         alt="Multimodal Model Interpretability" />
+</a>
 
-**McGill Artificial Intelligence Society — MAIS Kernel**  
-*October 2026 – Present*
+Investigating concept representation and neuron-level
+selectivity in vision-language models.
 
-Investigating how vision-language models represent visual
-and textual concepts through neuron-level activation analysis.
+**Status:** Ongoing research
 
-**Technical focus:** PyTorch, SmolVLM2, mechanistic
-interpretability, activation probing, multimodal learning.
-
-[View research project](./multimodal-interpretability/README.md)
-
----
-
-### Large Language Models for Financial Document Analysis
-
-**McGill University — Desautels Faculty of Management**  
-*Summer 2026*
-
-Developed and evaluated a local LLM-based information
-extraction pipeline for French corporate documents,
-combining model inference with deterministic validation.
-
-**Technical focus:** Python, Qwen2.5, NLP, high-performance
-computing, prompt optimization, information extraction.
-
-[View research project](./financial-document-analysis/README.md)
+[Explore research project →](./multimodal-interpretability/README.md)
 
 ---
 
-### Acoustic Voice Clone Detection
+<a href="./financial-document-analysis/README.md">
+    <img src="./assets/financial-banner.svg"
+         width="100%"
+         alt="Financial Document Analysis" />
+</a>
 
-**McGill University — Shared Reality Lab**  
-*January – May 2026*
+Development and evaluation of a local LLM extraction
+pipeline for French corporate documents.
 
-Investigated lightweight and interpretable acoustic methods
-for distinguishing degraded synthetic speech from natural speech.
+[Explore research project →](./financial-document-analysis/README.md)
 
-**Technical focus:** Python, Parselmouth, acoustic features,
-signal processing, machine learning.
+---
 
-[View research project](./voice-clone-detection/README.md)
+<a href="./voice-clone-detection/README.md">
+    <img src="./assets/voice-clone-banner.svg"
+         width="100%"
+         alt="Acoustic Voice Clone Detection" />
+</a>
+
+Lightweight and interpretable acoustic classification
+methods for detecting degraded voice-cloning outputs.
+
+[Explore research project →](./voice-clone-detection/README.md)
 
 ## Publications
 
-**Shokr, J., et al. (2026)**
+**Shokr, J., Papadopoulos, M., Cooperstock, J.,
+& Orepić, P. (2026).**
 
 [Low-Cost Detection of Degraded Voice Clones via Source-Output Acoustic Consistency](https://arxiv.org/abs/2605.08165)
 
-First-author research preprint.
+First-author arXiv research preprint.
 
 ## Research Interests
 
@@ -82,10 +77,15 @@ First-author research preprint.
 - Large language models
 - Audio and speech technologies
 - Computational neuroscience and neurotechnology
-- Applied machine learning
 
 ---
 
-*This portfolio presents research summaries and individual
-contributions. Original source code, datasets, and unpublished
-research findings are not included.*
+<div align="center">
+
+*Research summaries and individual contributions.
+Original research code and unpublished findings
+are not included.*
+
+[Return to GitHub Profile](https://github.com/jana-shokr)
+
+</div>
