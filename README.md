@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/Jana_Shokr-Research_Portfolio-121D38?style=for-the-badge&labelColor=121D38&color=121D38" alt="Research Portfolio" />
-
-# Research Portfolio
-
-*Artificial Intelligence · Software Engineering · Intelligent Systems*
-
-McGill University, Montréal, Canada
+<img src="./assets/research-banner.svg"
+     width="100%"
+     alt="Jana Shokr — Research Portfolio" />
 
 [GitHub](https://github.com/jana-shokr) ·
 [LinkedIn](https://www.linkedin.com/in/jana-shokr/)
